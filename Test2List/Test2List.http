@@ -1,0 +1,6 @@
+@Test2List_HostAddress = http://localhost:5115
+
+GET {{Test2List_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
